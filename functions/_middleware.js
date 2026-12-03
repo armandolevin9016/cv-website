@@ -71,10 +71,10 @@ function loginPage(message) {
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
 <title>Armando Weder – Bewerbungsportfolio</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e564f'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23f4fbf9' font-family='Georgia,serif' font-weight='700'%3EAW%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300e676'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%2304140c' font-family='Georgia,serif' font-weight='700'%3EAW%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#f6f4ef;--surface:#fffcf8;--ink:#1c1915;--muted:#5c564c;--line:#ddd4c6;--line-strong:#8a8174;--accent:#0e564f;--accent-hover:#0a3f3a;--accent-ink:#f4fbf9;--err:#9b1c1c;--shadow:0 18px 40px rgba(28,25,21,.06);color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#111413;--surface:#1b201e;--ink:#f3f0e8;--muted:#c4bdb2;--line:#3a4440;--line-strong:#9a9288;--accent:#9ee0d6;--accent-hover:#c4f3ec;--accent-ink:#06211e;--err:#ffb4a8;--shadow:0 18px 40px rgba(0,0,0,.35);color-scheme:dark}}
+:root{--bg:#0a0a0a;--surface:#111111;--ink:#f4f4f5;--muted:#a3a3a3;--line:#204833;--line-strong:#3d8f62;--accent:#00e676;--accent-hover:#69f0ae;--accent-ink:#04140c;--err:#ffb4a8;--shadow:0 18px 40px rgba(0,0,0,.45);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0a0a;--surface:#111111;--ink:#f4f4f5;--muted:#a3a3a3;--line:#204833;--line-strong:#3d8f62;--accent:#00e676;--accent-hover:#69f0ae;--accent-ink:#04140c;--err:#ffb4a8;--shadow:0 18px 40px rgba(0,0,0,.45);color-scheme:dark}}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:1.25rem;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Noto Sans","Helvetica Neue",Arial,sans-serif;font-size:1.0625rem;line-height:1.6}

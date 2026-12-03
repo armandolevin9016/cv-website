@@ -29,7 +29,7 @@
 
   function paintChrome(theme) {
     if (themeMeta) {
-      themeMeta.setAttribute("content", theme === "dark" ? "#111413" : "#f6f4ef");
+      themeMeta.setAttribute("content", theme === "dark" ? "#0a0a0a" : "#f4faf6");
     }
   }
 
