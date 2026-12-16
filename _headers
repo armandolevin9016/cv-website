@@ -25,5 +25,5 @@
 /assets/*
 	Cache-Control: public, max-age=86400
 
-/assets/lebenslauf-platzhalter.pdf
-	Content-Disposition: attachment; filename="Armando-Weder-Lebenslauf-Platzhalter.pdf"
+/assets/Lebenslauf-Armando-Weder.pdf
+	Content-Disposition: attachment; filename="Lebenslauf-Armando-Weder.pdf"
