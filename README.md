@@ -24,12 +24,12 @@ Die Website-Dateien liegen im Stamm des Repositorys. In Cloudflare Pages ist das
 | `robots.txt` | Sperrt die ganze Seite für Suchmaschinen |
 | `_headers` | Sicherheits- und Cache-Header für Cloudflare Pages |
 | `assets/og.png` | Bild für Linkvorschauen |
-| `assets/lebenslauf-platzhalter.pdf` | Lebenslauf zum Herunterladen, mit denselben Beispieldaten |
+| `assets/Lebenslauf-Armando-Weder.pdf` | Lebenslauf zum Herunterladen, mit denselben Beispieldaten |
 
 ## Inhalt ändern
 
 1. `index.html` öffnen und die Texte anpassen. Den Hinweis «Platzhalter» entfernen, sobald die echte Angabe steht.
-2. Das eigene PDF nach `assets/` legen. In `index.html` den Link `assets/lebenslauf-platzhalter.pdf` anpassen, wenn der Dateiname sich ändert.
+2. Das eigene PDF nach `assets/` legen. In `index.html` den Link `assets/Lebenslauf-Armando-Weder.pdf` anpassen, wenn der Dateiname sich ändert.
 3. Speichern, committen und auf den Branch `main` pushen.
 
 Cloudflare Pages veröffentlicht danach automatisch neu. Ein lokaler Build ist nicht nötig.
